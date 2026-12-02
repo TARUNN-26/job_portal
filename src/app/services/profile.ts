@@ -26,7 +26,7 @@ export interface ProfileResponse {
 })
 export class ProfileService {
 
-  private apiUrl = 'http://localhost:5000/api/profile';
+  private apiUrl = 'http://job-portal-prpn.vercel.app/api/profile';
 
   constructor(private http: HttpClient) {}
 

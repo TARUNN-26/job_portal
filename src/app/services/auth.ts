@@ -31,7 +31,7 @@ export interface RegisterResponse {
 })
 
 export class AuthService {
-  private apiUrl ='http://localhost:5000/api/auth';
+  private apiUrl ='http://job-portal-prpn.vercel.app/api/auth';
 
 
   constructor( private http: HttpClient ) {}

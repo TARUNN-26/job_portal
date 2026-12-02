@@ -69,7 +69,7 @@ export class Recommendations implements OnInit {
     this.infoMessage = '';
 
     this.http.get<RecommendationsResponse>(
-      'http://localhost:5000/api/jobs/recommended',
+      'http://job-portal-prpn.vercel.app/api/jobs/recommended',
       { headers: { Authorization: `Bearer ${token}` } }
     ).subscribe({
       next: (response) => {

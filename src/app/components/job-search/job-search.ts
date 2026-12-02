@@ -66,7 +66,7 @@ export class JobSearch implements OnInit {
   this.errorMessage = '';
 
   this.http
-    .get<JobsResponse>('http://localhost:5000/api/jobs')
+    .get<JobsResponse>('http://job-portal-prpn.vercel.app/api/jobs')
     .subscribe({
       next: (response) => {
   console.log('Jobs API response:', response);

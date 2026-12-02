@@ -29,7 +29,7 @@ export interface CreateJobResponse {
   providedIn: 'root'
 })
 export class JobService {
-  private apiUrl = 'http://localhost:5000/api/jobs';
+  private apiUrl = 'http://job-portal-prpn.vercel.app/api/jobs';
 
   constructor(private http: HttpClient, private authService: AuthService) {}
 
