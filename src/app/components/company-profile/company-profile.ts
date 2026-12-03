@@ -39,7 +39,7 @@ export class CompanyProfile implements OnInit {
   errorMessage = '';
   successMessage = '';
 
-  private apiUrl = 'http://job-portal-prpn.vercel.app/api/profile/company/me';
+  private apiUrl = 'https://job-portal-prpn.vercel.app/api/profile/company/me';
 
   constructor(
     private http: HttpClient,

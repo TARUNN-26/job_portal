@@ -38,7 +38,7 @@ export interface MyApplicationsResponse {
   providedIn: 'root'
 })
 export class ApplicationService {
-  private apiUrl = 'http:/https://job-portal-prpn.vercel.app/api/applications';
+  private apiUrl = 'https://job-portal-prpn.vercel.app/api/applications';
 
   constructor(
     private http: HttpClient,

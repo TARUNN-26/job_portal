@@ -64,7 +64,7 @@ export class RecruiterJobs implements OnInit {
     this.errorMessage = '';
 
     this.http.get<MyJobsResponse>(
-      'http://job-portal-prpn.vercel.app/api/jobs/my-jobs',
+      'https://job-portal-prpn.vercel.app/api/jobs/my-jobs',
       {
         headers: { Authorization: `Bearer ${token}` }
       }

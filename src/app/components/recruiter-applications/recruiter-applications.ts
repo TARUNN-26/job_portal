@@ -69,7 +69,7 @@ export class RecruiterApplications implements OnInit {
 
 
     this.http.get<RecruiterApplicationsResponse>(
-      'http://job-portal-prpn.vercel.app/api/applications/recruiter/me',
+      'https://job-portal-prpn.vercel.app/api/applications/recruiter/me',
       {
         headers: {
           Authorization: `Bearer ${token}`
@@ -122,7 +122,7 @@ updateStatus(application: RecruiterApplication, newStatus: string): void {
       status: string;
     };
   }>(
-    `http://job-portal-prpn.vercel.app/api/applications/${application.application_id}/status`,
+    `https://job-portal-prpn.vercel.app/api/applications/${application.application_id}/status`,
     { status: newStatus },
     {
       headers: {
