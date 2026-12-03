@@ -276,14 +276,18 @@ router.post('/login', async (req, res) => {
 
         const user =
             result.rows[0];
-
+        
+        console.log('Login email:', normalizedEmail);
+        console.log('User found:', result.rows.length > 0);
+        console.log('Stored hash starts with:', user.password?.substring(0, 7));    
 
         const passwordMatches =
             await bcrypt.compare(
                 password,
                 user.password
             );
-
+            
+        console.log('Password matches:', passwordMatches);
 
         if (!passwordMatches) {
 
